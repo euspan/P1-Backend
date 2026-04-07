@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+
+# Database
+mongo_data/
+
+# Testing
+.pytest_cache/
+
+# Docker
+.dockerignore
